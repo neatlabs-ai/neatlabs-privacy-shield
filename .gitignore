@@ -1,0 +1,56 @@
+# ── Python ──────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+*.pyo
+*.pyd
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+MANIFEST
+
+# ── Virtual environments ─────────────────────────
+.env
+.venv
+env/
+venv/
+ENV/
+
+# ── User config & secrets (NEVER commit these) ───
+.privacy_shield_v2.json
+.privacy_shield_v2.db
+.privacy_shield_v2.db-wal
+.privacy_shield_v2.db-shm
+*.json.bak
+
+# ── IDE & editor ─────────────────────────────────
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# ── Build & packaging ────────────────────────────
+*.spec
+dist/
+build/
+installer/
+*.msi
+*.exe
+
+# ── Logs & reports ───────────────────────────────
+logs/
+*.log
+reports/
+exports/
+
+# ── Test artifacts ───────────────────────────────
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/

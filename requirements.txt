@@ -1,0 +1,15 @@
+# NEATLABS™ Windows Privacy Shield — Dependencies
+# Python 3.8+  |  Windows 10 1607+
+
+# Core UI & system
+customtkinter>=5.2.2
+psutil>=5.9.0
+requests>=2.31.0
+Pillow>=10.0.0
+pyperclip>=1.8.2
+dnspython>=2.4.0
+packaging>=23.0
+
+# AI providers — at least one required for AI features
+openai==0.28          # Pinned: legacy ChatCompletion.create API (intentional)
+anthropic>=0.25.0     # Optional: takes priority over OpenAI when key is set
