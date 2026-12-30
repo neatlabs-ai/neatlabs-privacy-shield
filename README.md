@@ -9,7 +9,7 @@
 [![Anthropic](https://img.shields.io/badge/AI-Anthropic%20Claude-CC785C.svg)](https://console.anthropic.com)
 [![NEATLABS™](https://img.shields.io/badge/Built%20by-NEATLABS™-00C8FF.svg)](https://neatlabs.com)
 
-Built by a Service-Disabled Veteran with 28+ years of federal cybersecurity experience. Practitioner-built, not vendor-pitched. Runs 100% locally — no cloud dependency, no telemetry, no subscription.
+Built by a veteran with 28+ years of federal cybersecurity experience. Practitioner-built, not vendor-pitched. Runs 100% locally — no cloud dependency, no telemetry, no subscription.
 
 ---
 
@@ -233,7 +233,7 @@ All background threads push callables onto `app.ui_queue`. The main thread drain
 
 **NEATLABS™** — practitioner-built tools for people who take security seriously.
 
-Service-Disabled Veteran-Owned Small Business (SDVOSB) · 28+ years federal cybersecurity · CMMC consulting · vCISO services
+Veteran-Owned Small Business (VOSB) · 28+ years federal cybersecurity · CMMC consulting · vCISO services
 
 ---
 
