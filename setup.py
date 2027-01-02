@@ -16,7 +16,7 @@ setup(
     long_description = long_description,
     long_description_content_type = "text/markdown",
     author           = "NEATLABS™",
-    url              = "https://github.com/neatlabs/privacy-shield",
+    url              = "https://github.com/neatlabs-ai/neatlabs-privacy-shield",
     license          = "MIT",
     packages         = find_packages(exclude=["tests*"]),
     python_requires  = ">=3.8",
