@@ -2870,7 +2870,7 @@ class HistoryTab(ctk.CTkFrame):
             "Delete all stored threat events from the database?\n\n"
             "Score history will be preserved. This cannot be undone.",
             icon="warning"):
-            threading.Thread(daemon=True, target=lambda: (
+            threading.Thread(target=lambda: (
                 self.app.db.purge_old_records(keep_days=0),
                 self.app.ui_queue.put(self.refresh)
             ), daemon=True).start()
@@ -3576,7 +3576,7 @@ class PrivacyShieldApp(ctk.CTk):
                     self.last_conns = conns
 
                     # ── Record connections for baselining ──
-                    threading.Thread(daemon=True, 
+                    threading.Thread(
                         target=lambda c=conns: self.baseliner.record_connections(c),
                         daemon=True).start()
 
@@ -3644,7 +3644,7 @@ class PrivacyShieldApp(ctk.CTk):
                     )
                     self.last_score = sd
 
-                    threading.Thread(daemon=True, target=lambda s=sd, tc=len(conns): self.db.insert_score(
+                    threading.Thread(target=lambda s=sd, tc=len(conns): self.db.insert_score(
                         s["score"], s.get("network_score",50), s.get("process_score",50),
                         s.get("breach_score",50), s.get("broker_score",50), tc
                     ), daemon=True).start()
